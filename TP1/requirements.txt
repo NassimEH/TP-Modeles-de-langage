@@ -1,0 +1,5 @@
+transformers==5.22.2
+torch==2.15.0
+plotly==6.8.0
+scikit-learn==1.9.1
+numpy

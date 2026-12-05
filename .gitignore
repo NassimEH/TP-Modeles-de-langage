@@ -1,0 +1,50 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+.eggs/
+dist/
+build/
+
+# Environnements virtuels
+.venv/
+venv/
+env/
+ENV/
+
+# Caches Hugging Face / Transformers
+.cache/
+**/transformers_cache/
+**/huggingface/
+*.bin
+*.safetensors
+*.pt
+*.pth
+*.ckpt
+
+# Jupyter
+.ipynb_checkpoints/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+.DS_Store
+Thumbs.db
+
+# Logs / temporaires
+*.log
+*.tmp
+tmp/
+temp/
+
+# Fichiers volumineux inutiles
+*.zip
+*.tar
+*.tar.gz
+*.7z
+*.model
+*.onnx
