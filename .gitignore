@@ -49,12 +49,14 @@ temp/
 *.model
 *.onnx
 
-# TP2 artifacts (poids, données, caches)
+# TP2 / TP3 artifacts (poids, données, caches, logs)
 **/gpt2_weights/
+**/gpt2_weights_tp2/
 **/sms_spam_collection/
 **/sms_spam_collection.zip
 **/train.csv
 **/test.csv
 TP2_extract/
+**/nb_exec_log.txt
 __pycache__/
 *.ckpt.*
