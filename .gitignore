@@ -60,3 +60,11 @@ TP2_extract/
 **/nb_exec_log.txt
 __pycache__/
 *.ckpt.*
+
+# TP4 artifacts kept locally, not part of the hand-in
+# emails perso, PDFs, cache IMAP, index Chroma, sujet
+TP4/data/
+TP4/chroma_db/
+TP4/**/*.sqlite
+TP4/**/*.sqlite3
+TP4/instructions_for_students.md
